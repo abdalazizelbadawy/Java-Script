@@ -27,3 +27,4 @@ if (typeof (st) === "string") {
 if (st.split(" ").filter(e => e === "Elzero").length === 1) {
   console.log("Good");
 }
+ console.log("Done");
